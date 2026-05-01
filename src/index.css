@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@keyframes scan {
+  0% { top: 12px; }
+  50% { top: calc(100% - 12px); }
+  100% { top: 12px; }
+}
+
+.animate-scan {
+  animation: scan 2s ease-in-out infinite;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
